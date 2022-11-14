@@ -1,1 +1,1 @@
-# [Dnamic Expresso](https://github.com/NeoSOFT-Technologies/dynamic-expresso-poc/wiki/Home)
+# [Dynamic Expresso](https://github.com/NeoSOFT-Technologies/dynamic-expresso-poc/wiki/Home)
