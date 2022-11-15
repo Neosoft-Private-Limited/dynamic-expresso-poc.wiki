@@ -6,7 +6,7 @@
 You need to create a class in which you have defined field, property, method, etc. as below.
 
 ```bash
-       public int fieldVal;
+        public int fieldVal;
         public int Val1 { get; set; }
 
         public int Evaluate(int value)
@@ -19,3 +19,20 @@ You need to create a class in which you have defined field, property, method, et
             fieldVal = value;
         }
 ```
+ 
+**how to access this class members in your expression**
+
+```bash
+    Interpreter interpreter = new Interpreter();
+    interpreter.Reference(typeof(AccessMemberDemo));
+    interpreter.SetVariable("demoObj", new AccessMemberDemo()
+    {
+         Val1 = 10
+     });
+
+    var result = interpreter.Eval(demoObj.Evaluate(demoObj.fieldVal + demoObj.Val1)");
+    Console.WriteLine(result);
+```
+
+
+
