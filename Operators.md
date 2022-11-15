@@ -10,7 +10,7 @@ You can use parentheses to change the order of evaluation imposed by operator pr
  ``` table of expression ```
 
 **Example:**
-```bash
+```C#
     string expression = "(2.00 + 2.00) * 2.00";
 
     Interpreter interpreter = new Interpreter();
@@ -21,7 +21,7 @@ You can use parentheses to change the order of evaluation imposed by operator pr
 
 
 **Example to evaluate list of expressions:**
-```bash
+```C#
    List<string> expressions = new List<string>()
     {
         "param1 + param2",
