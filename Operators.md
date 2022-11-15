@@ -11,7 +11,16 @@ You can use parentheses to change the order of evaluation imposed by operator pr
 
 **Example:**
 ```bash
-List<string> expressions = new List<string>()
+    string expression = "(2.00 + 2.00) * 2.00";
+
+    Interpreter interpreter = new Interpreter();
+    var result = interpreter.Eval(expression);
+
+    Console.WriteLine("{0} = {1}", expression, result);
+
+**Example to evaluate list of expressions:**
+```bash
+   List<string> expressions = new List<string>()
     {
         "param1 + param2",
         "param1 - param2",
