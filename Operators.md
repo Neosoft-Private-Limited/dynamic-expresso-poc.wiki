@@ -17,6 +17,8 @@ You can use parentheses to change the order of evaluation imposed by operator pr
     var result = interpreter.Eval(expression);
 
     Console.WriteLine("{0} = {1}", expression, result);
+```
+
 
 **Example to evaluate list of expressions:**
 ```bash
