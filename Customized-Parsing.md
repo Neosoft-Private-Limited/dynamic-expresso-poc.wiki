@@ -1,4 +1,4 @@
-### Introduction
+### ℹ️ Introduction
 The **Dynamic Expresso** library allows you to customize the expression parser. You can use different options to customize the parser, such as `EnableReflection`, `EnableAssignment`, etc.
 
 *Considering following example with default settings*
