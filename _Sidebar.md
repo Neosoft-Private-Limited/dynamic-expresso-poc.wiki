@@ -10,4 +10,4 @@
 ### [Identifiers Detection](https://github.com/NeoSOFT-Technologies/dynamic-expresso-poc/wiki/Identifiers-Detection)
 ### [Dynamic Delegates](https://github.com/NeoSOFT-Technologies/dynamic-expresso-poc/wiki/Dynamic-Delegates)
 ### [Lambda Expressions](https://github.com/NeoSOFT-Technologies/dynamic-expresso-poc/wiki/Lambda-Expressions)
-### [Lambda Expressions](https://github.com/NeoSOFT-Technologies/dynamic-expresso-poc/wiki/Customized Parsing)
+### [Customized Parsing](https://github.com/NeoSOFT-Technologies/dynamic-expresso-poc/wiki/Customized-Parsing)
