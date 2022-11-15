@@ -1,5 +1,5 @@
 ### Introduction
-- Operators are the special symbols like +, _, X, /, etc. that perform some action on operands. By using this you can perform various mathematical operation, bitwise or conditional manipulations.
+- Operators are the special symbols like +, -, X, /, etc. that perform some action on operands. By using this you can perform various mathematical operation, bitwise or conditional manipulations.
 - The ``` Dynamic Expresso ``` library manages a large set of C# operators, and it also respects the C# precedence rules of operators i.e BEDMAS rule of operators.
 - Operator precedence and associativity determine the order in which the operations in an expression are performed.
 You can use parentheses to change the order of evaluation imposed by operator precedence and associativity.
