@@ -5,7 +5,7 @@
 ### Example:
 You need to create a class in which you have defined field, property, method, etc. as below.
 
-```bash
+```C#
         public int fieldVal;
         public int Val1 { get; set; }
 
@@ -22,7 +22,7 @@ You need to create a class in which you have defined field, property, method, et
  
 **how to access this class members in your expression**
 
-```bash
+```C#
     Interpreter interpreter = new Interpreter();
     interpreter.Reference(typeof(AccessMemberDemo));
     interpreter.SetVariable("demoObj", new AccessMemberDemo()
