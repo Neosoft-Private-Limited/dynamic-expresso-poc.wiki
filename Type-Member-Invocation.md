@@ -34,5 +34,5 @@ You need to create a class in which you have defined field, property, method, et
     Console.WriteLine(result);
 ```
 
-
+You can reference any other custom .NET type by using ``` Interpreter.Reference ``` method. So here we have register our class reference type in the interpreter.
 
