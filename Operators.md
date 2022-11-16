@@ -11,25 +11,22 @@ You can use parentheses to change the order of evaluation imposed by operator pr
 <body>
 <!--StartFragment-->
 <table>
-<tr><th></th> <th></th></tr>
-<tr><th></th><td></td</tr>
-<tr><th></th><td></td</tr>
+<tr><th>Type</th> <th>Operators</th></tr>
+<tr><th>Arithmetic </th><td>-, +, *, /, %</td</tr>
+<tr><th>Logical </th><td>&&, \\|\\|, !, ^</td</tr>
+<tr><th>Comparison </th><td>==,!=, >, <, >=, <=</td</tr>
+<tr><th>String Concatenation</th><td> +</td</tr>
+<tr><th>Assignment</th><td> =,</td</tr>
+<tr><th>Others</th><td>., new, (), [], ?:, ??, typeof</td</tr>
 
 </table>
-Type | Operators
--- | --
-Arithmetic | -, +, *, /, %
-Logical | &&, \\|\\|, !, ^
-Comparison | ==,!=, >, <, >=, <=
-Assignment | =,
-String Concatenation | +
-Others | ., new, (), [], ?:, ??, typeof
-
 <!--EndFragment-->
 </body>
 </html>
 
+
 **Example:**
+
 ```C#
     string expression = "(2.00 + 2.00) * 2.00";
 
