@@ -10,7 +10,7 @@ You can use parentheses to change the order of evaluation imposed by operator pr
  <html>
 <body>
 <!--StartFragment-->
-<table>
+<table style="text-align: left">
 <tr><th>Type</th> <th>Operators</th></tr>
 <tr><th>Arithmetic </th><td>-, +, *, /, %</td</tr>
 <tr><th>Logical </th><td>&&, \\|\\|, !, ^</td</tr>
@@ -57,10 +57,3 @@ You can use parentheses to change the order of evaluation imposed by operator pr
         Console.WriteLine("{0} = {1}", expression, result);
     }
 ```
-Type	Operators
-[Arithmetic](https://riptutorial.com/dynamic-expresso/learn/100008/operators#arithmetic)	-, +, *, /, %
-[Logical](https://riptutorial.com/dynamic-expresso/learn/100008/operators#logical)	&&, \|\|, !, ^
-[Comparison](https://riptutorial.com/dynamic-expresso/learn/100008/operators#comparison)	==,!=, >, <, >=, <=
-[Assignment](https://riptutorial.com/dynamic-expresso/learn/100008/operators#assignment)	=,
-[String Concatenation](https://riptutorial.com/dynamic-expresso/learn/100008/operators#string-concatenation)	+
-[Others](https://riptutorial.com/dynamic-expresso/learn/100008/operators#others)	., new, (), [], ?:, ??, typeof
