@@ -20,7 +20,7 @@ You need to create a class in which you have defined field, property, method, et
         }
 ```
  
-**how to access this class members in your expression**
+**Now you can see how to access this class members in your expression**
 
 ```C#
     Interpreter interpreter = new Interpreter();
