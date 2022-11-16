@@ -30,7 +30,7 @@ You need to create a class in which you have defined field, property, method, et
          Val1 = 10
      });
 
-    var result = interpreter.Eval(demoObj.Evaluate(demoObj.fieldVal + demoObj.Val1)");
+    var result = interpreter.Eval("demoObj.Evaluate(demoObj.fieldVal + demoObj.Val1)");
     Console.WriteLine(result);
 ```
 
