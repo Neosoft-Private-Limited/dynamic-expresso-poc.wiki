@@ -1,7 +1,7 @@
 # [Dynamic Expresso](https://github.com/NeoSOFT-Technologies/dynamic-expresso-poc/wiki)
 
 
-### [Environment Setup](https://github.com/NeoSOFT-Technologies/dynamic-expresso-poc/wiki/Setup)
+### [Setup](https://github.com/NeoSOFT-Technologies/dynamic-expresso-poc/wiki/Setup)
 ### [Basic Features](https://github.com/NeoSOFT-Technologies/dynamic-expresso-poc/wiki/Basic-Features)
 ### [Operators](https://github.com/NeoSOFT-Technologies/dynamic-expresso-poc/wiki/Operators)
 ### [Type Member Invocation](https://github.com/NeoSOFT-Technologies/dynamic-expresso-poc/wiki/Type-Member-Invocation)
