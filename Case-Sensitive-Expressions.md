@@ -18,6 +18,7 @@ public static void Example1()
 Let's run the above code, and you will see the following exception.
 
 `DynamicExpresso.Exceptions.UnknownIdentifierException: 'Unknown identifier 'VAL' (at index 6).`
+
 To use case insensitive expressions, pass **InterpreterOptions.CaseInsensitive** options to **Interpreter** constructor as a parameter, as shown below.
 
 ```C#
