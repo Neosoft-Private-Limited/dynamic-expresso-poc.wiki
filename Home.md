@@ -12,7 +12,7 @@
 * Full suite of unit tests
 * Good performance compared to other similar projects
 * Partial support of generic, params array and extension methods (only with implicit generic arguments detection)
-* Partial support of dynamic (ExpandoObject for get properties, method invocation and indexes(#142), see #72. DynamicObject for get properties and indexes, see #142)
+* Partial support of dynamic (ExpandoObject for get properties, method invocation and indexes)
 * Partial support of lambda expressions (disabled by default, because it has a slight performance penalty)
 * Case insensitive expressions (default is case sensitive)
 * Ability to discover identifiers (variables, types, parameters) of a given expression
