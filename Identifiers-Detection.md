@@ -56,6 +56,6 @@ public static void Example2()
 }
 ```
 
-Let's run the above code, and you will see the following output
+Let's run the above code, and you will see the following output.
 
 `Identifier "z" is not defined in your expression.`
