@@ -2,7 +2,7 @@ Exception handling helps you deal with any unexpected or exceptional situations 
 
 If the syntax of the text is invalid or if there is an error during the parsing, it will throw a ParseException. A ParseException will be thrown whenever an expression cannot be compiled.
 
-Let's consider the following simple example where the expression syntax is invalid
+Let's consider the following simple example where the expression syntax is invalid.
 
 ```C#
 public static void Example1()
